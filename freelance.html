@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Freelance — работы Дины Курбановой">
+  <title>Freelance — Dina Kurbanova</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/normalize.css@8.0.1/normalize.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="cursor" id="customCursor"></div>
+
+  <div class="bg-decor" aria-hidden="true"></div>
+  <div class="bg-matrix" aria-hidden="true" id="matrixBg"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-vignette" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="header">
+    <nav class="header__nav">
+      <ul class="header__nav-list">
+        <li class="header__nav-item"><a href="index.html#about" class="header__link">▶ ABOUT ME</a></li>
+        <li class="header__nav-item"><a href="index.html#what" class="header__link">▶ WHAT I DO</a></li>
+        <li class="header__nav-item"><a href="index.html#faq" class="header__link">▶ FAQ</a></li>
+        <li class="header__nav-item"><a href="index.html#contact" class="header__link">▶ LET'S TALK</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="gallery-page">
+    <div class="gallery-page__header">
+      <a href="index.html#what" class="gallery-page__back">← НАЗАД</a>
+      <h1 class="gallery-page__title">FREELANCE</h1>
+    </div>
+
+    <div class="gallery-page__slider">
+      <a href="digital.html" class="gallery-page__arrow gallery-page__arrow--prev" aria-label="Предыдущая категория — Digital">←</a>
+      <div class="gallery-page__grid" id="galleryGrid"></div>
+      <a href="academic.html" class="gallery-page__arrow gallery-page__arrow--next" aria-label="Следующая категория — Academic">→</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 DINA KURBANOVA</p>
+  </footer>
+
+  <script>
+    window.projects = [
+      { img: 'images/wb1.jpg', title: 'WB work' },
+      { img: 'images/wb2.jpg', title: 'WB work' },
+      { img: 'images/wb3.png', title: 'WB work' },
+      { img: 'images/WebDes.png', title: 'Client Work: Web Design' },
+      { img: 'images/WebDes2.png', title: 'Client Work: Web Design' },
+      { img: 'images/car.jpg', title: 'Client Work: Car Sticker' },
+      { img: 'images/Book.jpg', title: 'Book Illustration' },
+      { img: 'images/Book2.jpg', title: 'Book Illustration' }
+    ];
+  </script>
+
+  <script src="matrix.js"></script>
+  <script src="gallery.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
