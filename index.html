@@ -3,29 +3,54 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Портфолио Дины Курбановой — дизайнера в стиле киберпанк">
+
+  <meta name="description" content="Dina Kurbanova's designer portfolio. Academic art, digital graphics and freelance design.">
+  <meta name="author" content="Dina Kurbanova">
+  <meta name="theme-color" content="#0a0020">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dina Kurbanova — Designer">
+  <meta property="og:description" content="Portfolio of Dina Kurbanova — designer. Academic art, digital graphics and freelance projects.">
+
   <title>Dina Kurbanova — Designer</title>
+
+  <link rel="icon" type="image/png" sizes="32x32" href="images/ui/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="images/ui/favicons/apple-touch-icon.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/normalize.css@8.0.1/normalize.css">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
 
-  <div class="cursor" id="customCursor"></div>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/normalize.css@8.0.1/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js" defer></script>
+  <script src="js/matrix.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="cursor" id="customCursor" aria-hidden="true"></div>
 
   <div class="bg-decor" aria-hidden="true"></div>
-  <div class="bg-matrix" aria-hidden="true" id="matrixBg"></div>
+  <div class="bg-matrix" id="matrixBg" aria-hidden="true"></div>
   <div class="bg-grid" aria-hidden="true"></div>
   <div class="bg-vignette" aria-hidden="true"></div>
   <div class="scanlines" aria-hidden="true"></div>
 
   <div class="decor" aria-hidden="true">
-    <svg class="decor__gear decor__gear--1" viewBox="0 0 100 100"><path fill="currentColor" d="M50 20a8 8 0 1 0 0 16 8 8 0 0 0 0-16zm0-12l3 6 7-2 2 7 7 2-2 7 6 3-6 3 2 7-7 2-2 7-7-2-3 6-3-6-7 2-2-7-7-2 2-7-6-3 6-3-2-7 7-2 2-7 7 2 3-6z"/></svg>
-    <svg class="decor__gear decor__gear--2" viewBox="0 0 100 100"><path fill="currentColor" d="M50 20a8 8 0 1 0 0 16 8 8 0 0 0 0-16zm0-12l3 6 7-2 2 7 7 2-2 7 6 3-6 3 2 7-7 2-2 7-7-2-3 6-3-6-7 2-2-7-7-2 2-7-6-3 6-3-2-7 7-2 2-7 7 2 3-6z"/></svg>
-    <svg class="decor__gear decor__gear--3" viewBox="0 0 100 100"><path fill="currentColor" d="M50 20a8 8 0 1 0 0 16 8 8 0 0 0 0-16zm0-12l3 6 7-2 2 7 7 2-2 7 6 3-6 3 2 7-7 2-2 7-7-2-3 6-3-6-7 2-2-7-7-2 2-7-6-3 6-3-2-7 7-2 2-7 7 2 3-6z"/></svg>
+    <svg class="decor__gear decor__gear--1" viewBox="0 0 100 100">
+      <path fill="currentColor" d="M50 20a8 8 0 1 0 0 16 8 8 0 0 0 0-16zm0-12l3 6 7-2 2 7 7 2-2 7 6 3-6 3 2 7-7 2-2 7-7-2-3 6-3-6-7 2-2-7-7-2 2-7-6-3 6-3-2-7 7-2 2-7 7 2 3-6z"/>
+    </svg>
+    <svg class="decor__gear decor__gear--2" viewBox="0 0 100 100">
+      <path fill="currentColor" d="M50 20a8 8 0 1 0 0 16 8 8 0 0 0 0-16zm0-12l3 6 7-2 2 7 7 2-2 7 6 3-6 3 2 7-7 2-2 7-7-2-3 6-3-6-7 2-2-7-7-2 2-7-6-3 6-3-2-7 7-2 2-7 7 2 3-6z"/>
+    </svg>
+    <svg class="decor__gear decor__gear--3" viewBox="0 0 100 100">
+      <path fill="currentColor" d="M50 20a8 8 0 1 0 0 16 8 8 0 0 0 0-16zm0-12l3 6 7-2 2 7 7 2-2 7 6 3-6 3 2 7-7 2-2 7-7-2-3 6-3-6-7 2-2-7-7-2 2-7-6-3 6-3-2-7 7-2 2-7 7 2 3-6z"/>
+    </svg>
+
     <span class="decor__symbol" style="top: 8%; left: 15%;">◆</span>
     <span class="decor__symbol decor__symbol--pink" style="top: 20%; right: 12%;">▲</span>
     <span class="decor__symbol decor__symbol--purple" style="top: 35%; left: 25%;">●</span>
@@ -35,7 +60,7 @@
   </div>
 
   <header class="header">
-    <nav class="header__nav">
+    <nav class="header__nav" aria-label="Main navigation">
       <ul class="header__nav-list">
         <li class="header__nav-item"><a href="#about" class="header__link">▶ ABOUT ME</a></li>
         <li class="header__nav-item"><a href="#what" class="header__link">▶ WHAT I DO</a></li>
@@ -43,148 +68,182 @@
         <li class="header__nav-item"><a href="#contact" class="header__link">▶ LET'S TALK</a></li>
       </ul>
     </nav>
+
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme" aria-pressed="false">
+      <span class="theme-toggle__icon" aria-hidden="true">☼</span>
+      <span class="theme-toggle__text">LIGHT MODE</span>
+    </button>
   </header>
 
-  <main>
-    <section class="hero" id="about">
-      <h1 class="hero__title">DINA KURBANOVA</h1>
+  <main id="main">
+    <section class="hero" id="about" aria-labelledby="heroTitle">
+      <h1 class="hero__title" id="heroTitle">DINA KURBANOVA</h1>
       <h2 class="hero__subtitle">ABOUT ME</h2>
       <p class="hero__text">
-        strong imagination, creative thinking, and teamwork skills.<br>
+        Strong imagination, creative thinking, and teamwork skills.
         I communicate easily with clients and solve creative tasks efficiently.
       </p>
     </section>
 
-    <section class="skills" id="skills">
-      <h2 class="section-title">Skills</h2>
+    <section class="skills" id="skills" aria-labelledby="skillsTitle">
+      <h2 class="section-title" id="skillsTitle">SKILLS</h2>
       <div class="skills__grid">
         <article class="skill-card">
-          <span class="skill-card__icon">🖊️</span>
+          <span class="skill-card__icon" aria-hidden="true">🖊️</span>
           <h3 class="skill-card__title">CORELDRAW</h3>
         </article>
         <article class="skill-card">
-          <span class="skill-card__icon">🎨</span>
+          <span class="skill-card__icon" aria-hidden="true">🎨</span>
           <h3 class="skill-card__title">FIGMA</h3>
         </article>
         <article class="skill-card">
-          <span class="skill-card__icon">🟦</span>
+          <span class="skill-card__icon" aria-hidden="true">🟦</span>
           <h3 class="skill-card__title">PHOTOSHOP</h3>
         </article>
         <article class="skill-card">
-          <span class="skill-card__icon">🖌️</span>
+          <span class="skill-card__icon" aria-hidden="true">🖌️</span>
           <h3 class="skill-card__title">ILLUSTRATOR</h3>
         </article>
       </div>
     </section>
 
-    <section class="what-i-do" id="what">
-      <h2 class="section-title">WHAT I DO</h2>
+    <section class="what-i-do" id="what" aria-labelledby="whatTitle">
+      <h2 class="section-title" id="whatTitle">WHAT I DO</h2>
       <div class="cyber-panel">
-        <div class="cyber-panel__hearts-top">♥ ♥ ♥ ♥ ♥</div>
+        <div class="cyber-panel__hearts-top" aria-hidden="true">♥ ♥ ♥ ♥ ♥</div>
         <div class="cyber-panel__content">
-          <div class="cyber-panel__hearts-left">♡ ♡ ♡ ♡</div>
+          <div class="cyber-panel__hearts-left" aria-hidden="true">♡ ♡ ♡ ♡</div>
           <div class="what-i-do__row">
             <a href="academic.html" class="btn-neon">ACADEMIC ART</a>
             <a href="digital.html" class="btn-neon">DIGITAL GRAPHICS</a>
           </div>
           <a href="freelance.html" class="btn-neon btn-neon--wide">FREELANCE</a>
-          <div class="cyber-panel__hearts-right">♡ ♡ ♡ ♡ ♡ ♡</div>
+          <div class="cyber-panel__hearts-right" aria-hidden="true">♡ ♡ ♡ ♡ ♡ ♡</div>
         </div>
       </div>
     </section>
 
-    <section class="faq" id="faq">
-      <h2 class="section-title">FAQ</h2>
+    <section class="faq" id="faq" aria-labelledby="faqTitle">
+      <h2 class="section-title" id="faqTitle">FAQ</h2>
 
-      <div class="faq__item">
-        <div class="faq__question">
-          <span class="faq__icon">⌬</span>
-          <span class="faq__text">How many edits are included, and how do we communicate?</span>
-          <span class="faq__arrow">⌄</span>
-        </div>
-        <div class="faq__answer">
-          <p style="margin-bottom: 12px;">3–5 rounds of edits are included.</p>
-          <p style="margin-bottom: 12px;">Instagram <a href="https://www.instagram.com/dinaagneeva" target="_blank" rel="noopener">dinaagneeva</a><br>Telegram <a href="https://t.me/dina_vii" target="_blank" rel="noopener">dina_vii</a><br>✉ <a href="mailto:d.agneeva@yandex.ru">d.agneeva@yandex.ru</a></p>
+      <article class="faq__item">
+        <h3 class="faq__heading">
+          <button class="faq__question" id="faqQuestion1" type="button" aria-expanded="false" aria-controls="faqAnswer1">
+            <span class="faq__icon" aria-hidden="true">⌬</span>
+            <span class="faq__text">How many edits are included, and how do we communicate?</span>
+            <span class="faq__arrow" aria-hidden="true">⌄</span>
+          </button>
+        </h3>
+        <div class="faq__answer" id="faqAnswer1" role="region" aria-labelledby="faqQuestion1" hidden>
+          <p>3–5 rounds of edits are included.</p>
+          <p>
+            Instagram <a href="https://www.instagram.com/dinaagneeva" target="_blank" rel="noopener noreferrer">dinaagneeva</a><br>
+            Telegram <a href="https://t.me/dina_vii" target="_blank" rel="noopener noreferrer">dina_vii</a><br>
+            Email <a href="mailto:d.agneeva@yandex.ru">d.agneeva@yandex.ru</a>
+          </p>
           <p>I reply within 24 hours. Let's create something beautiful together!</p>
         </div>
-      </div>
+      </article>
 
-      <div class="faq__item">
-        <div class="faq__question">
-          <span class="faq__icon">⧉</span>
-          <span class="faq__text">Do you design product cards for Wildberries &amp; Ozon?</span>
-          <span class="faq__arrow">⌄</span>
-        </div>
-        <div class="faq__answer">
-          <p style="margin-bottom: 12px;">Yes, I do!</p>
-          <p style="margin-bottom: 12px;">I create product cards for Wildberries and Ozon — from the main image to infographics and text listings.</p>
+      <article class="faq__item">
+        <h3 class="faq__heading">
+          <button class="faq__question" id="faqQuestion2" type="button" aria-expanded="false" aria-controls="faqAnswer2">
+            <span class="faq__icon" aria-hidden="true">⧉</span>
+            <span class="faq__text">Do you design product cards for Wildberries &amp; Ozon?</span>
+            <span class="faq__arrow" aria-hidden="true">⌄</span>
+          </button>
+        </h3>
+        <div class="faq__answer" id="faqAnswer2" role="region" aria-labelledby="faqQuestion2" hidden>
+          <p>Yes, I do!</p>
+          <p>I create product cards for Wildberries and Ozon — from the main image to infographics and text listings.</p>
           <p>I already have experience with this, so you don't have to explain everything from scratch.</p>
         </div>
-      </div>
+      </article>
 
-      <div class="faq__item">
-        <div class="faq__question">
-          <span class="faq__icon">⎔</span>
-          <span class="faq__text">Do you offer full branding packages?</span>
-          <span class="faq__arrow">⌄</span>
-        </div>
-        <div class="faq__answer">
-          <p style="margin-bottom: 12px;">Yes, I do.</p>
-          <p style="margin-bottom: 12px;">Full branding package includes: logo + packaging + brandbook.</p>
+      <article class="faq__item">
+        <h3 class="faq__heading">
+          <button class="faq__question" id="faqQuestion3" type="button" aria-expanded="false" aria-controls="faqAnswer3">
+            <span class="faq__icon" aria-hidden="true">⎔</span>
+            <span class="faq__text">Do you offer full branding packages?</span>
+            <span class="faq__arrow" aria-hidden="true">⌄</span>
+          </button>
+        </h3>
+        <div class="faq__answer" id="faqAnswer3" role="region" aria-labelledby="faqQuestion3" hidden>
+          <p>Yes, I do.</p>
+          <p>Full branding package includes: logo + packaging + brandbook.</p>
           <p>Price: starting from $20.</p>
         </div>
-      </div>
+      </article>
 
-      <div class="faq__item">
-        <div class="faq__question">
-          <span class="faq__icon">◈</span>
-          <span class="faq__text">Can you create academic / traditional style artwork?</span>
-          <span class="faq__arrow">⌄</span>
-        </div>
-        <div class="faq__answer">
-          <p style="margin-bottom: 12px;">Yes, I can.</p>
-          <p style="margin-bottom: 12px;">I create academic drawings, paintings, and traditional-style illustrations.</p>
+      <article class="faq__item">
+        <h3 class="faq__heading">
+          <button class="faq__question" id="faqQuestion4" type="button" aria-expanded="false" aria-controls="faqAnswer4">
+            <span class="faq__icon" aria-hidden="true">◈</span>
+            <span class="faq__text">Can you create academic / traditional style artwork?</span>
+            <span class="faq__arrow" aria-hidden="true">⌄</span>
+          </button>
+        </h3>
+        <div class="faq__answer" id="faqAnswer4" role="region" aria-labelledby="faqQuestion4" hidden>
+          <p>Yes, I can.</p>
+          <p>I create academic drawings, paintings, and traditional-style illustrations.</p>
           <p>You can see examples in my portfolio.</p>
         </div>
-      </div>
+      </article>
 
-      <div class="faq__item">
-        <div class="faq__question">
-          <span class="faq__icon">⟁</span>
-          <span class="faq__text">How much does a logo cost and how long does it take?</span>
-          <span class="faq__arrow">⌄</span>
-        </div>
-        <div class="faq__answer">
-          <p style="margin-bottom: 12px;">Logo design — $100.</p>
-          <p style="margin-bottom: 12px;">3 days (from brief to final files).</p>
+      <article class="faq__item">
+        <h3 class="faq__heading">
+          <button class="faq__question" id="faqQuestion5" type="button" aria-expanded="false" aria-controls="faqAnswer5">
+            <span class="faq__icon" aria-hidden="true">⟁</span>
+            <span class="faq__text">How much does a logo cost and how long does it take?</span>
+            <span class="faq__arrow" aria-hidden="true">⌄</span>
+          </button>
+        </h3>
+        <div class="faq__answer" id="faqAnswer5" role="region" aria-labelledby="faqQuestion5" hidden>
+          <p>Logo design — $100.</p>
+          <p>3 days (from brief to final files).</p>
           <p>Includes: 3–5 edits, source files, and all formats (PNG, JPG, SVG, PDF).</p>
         </div>
-      </div>
+      </article>
     </section>
 
-    <section class="contact" id="contact">
+    <section class="contact" id="contact" aria-labelledby="contactTitle">
       <div class="contact__info">
-        <h2 class="contact__title">LET'S TALK</h2>
+        <h2 class="contact__title" id="contactTitle">LET'S TALK</h2>
+
         <ul class="contact__list">
           <li class="contact__item">
-            <svg class="contact__icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-            <a href="https://www.instagram.com/dinaagneeva" target="_blank" rel="noopener" class="contact__link">dinaagneeva</a>
+            <svg class="contact__icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+            </svg>
+            <a href="https://www.instagram.com/dinaagneeva" target="_blank" rel="noopener noreferrer" class="contact__link">dinaagneeva</a>
           </li>
+
           <li class="contact__item">
-            <svg class="contact__icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
-            <a href="https://t.me/dina_vii" target="_blank" rel="noopener" class="contact__link">dina_vii</a>
+            <svg class="contact__icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+            <a href="https://t.me/dina_vii" target="_blank" rel="noopener noreferrer" class="contact__link">dina_vii</a>
           </li>
+
           <li class="contact__item">
-            <span class="contact__icon" style="display: inline-flex; align-items: center; justify-content: center; font-size: 2rem;">✉</span>
+            <span class="contact__icon" aria-hidden="true">✉</span>
             <a href="mailto:d.agneeva@yandex.ru" class="contact__link">d.agneeva@yandex.ru</a>
           </li>
         </ul>
       </div>
 
       <div class="contact__visual">
-        <img src="images/girl.jpg" alt="Дина Курбанова — дизайнер" class="contact__photo">
+        <img
+          src="images/ui/girl.jpg"
+          alt="Portrait of designer Dina Kurbanova"
+          class="contact__photo"
+          loading="lazy"
+          width="500"
+          height="600"
+        >
+
         <div class="contact__continue">
-          <button class="btn-neon" id="openContactModal" style="margin-top: 20px; width: 100%;">
+          <button class="btn-neon" id="openContactModal" type="button">
             INITIATE CONTACT _
           </button>
         </div>
@@ -196,33 +255,44 @@
     <p>&copy; 2026 DINA KURBANOVA</p>
   </footer>
 
-  <div class="cyber-modal" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="cyber-modal__overlay" id="closeModal"></div>
+  <div
+    class="cyber-modal"
+    id="contactModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    aria-hidden="true"
+    inert
+  >
+    <div class="cyber-modal__overlay" id="modalOverlay"></div>
+
     <div class="cyber-modal__window">
       <div class="cyber-modal__header">
-        <span class="cyber-modal__title" id="modalTitle"></span>
-        <button class="cyber-modal__close" id="closeModalBtn" aria-label="Закрыть окно">✕</button>
+        <h2 class="cyber-modal__title" id="modalTitle">SECURE CONNECTION</h2>
+        <button class="cyber-modal__close" id="closeModalBtn" type="button" aria-label="Close contact window">✕</button>
       </div>
-      <form action="https://formspree.io/f/mgaojpjw" method="POST" class="cyber-form">
+
+      <form action="https://formspree.io/f/mgaojpjw" method="POST" class="cyber-form" id="contactForm">
         <div class="cyber-form__group">
-          <label for="name" class="cyber-form__label">> ИДЕНТИФИКАТОР (ИМЯ / НИКНЕЙМ):</label>
-          <input type="text" id="name" name="name" required placeholder="Введите имя..." autocomplete="off" class="cyber-form__input">
+          <label for="name" class="cyber-form__label">&gt; IDENTIFIER (NAME / NICKNAME):</label>
+          <input type="text" id="name" name="name" required minlength="2" maxlength="80" autocomplete="name" placeholder="Enter your name..." class="cyber-form__input">
         </div>
+
         <div class="cyber-form__group">
-          <label for="contact" class="cyber-form__label">> КАНАЛ СВЯЗИ (ТЕЛЕФОН / TG / INST):</label>
-          <input type="text" id="contact" name="contact" required placeholder="+7 999... или @nickname" autocomplete="off" class="cyber-form__input">
+          <label for="contactField" class="cyber-form__label">&gt; CONTACT CHANNEL (PHONE / TG / INST):</label>
+          <input type="text" id="contactField" name="contact" required maxlength="120" placeholder="+7 999... or @nickname" class="cyber-form__input">
         </div>
+
         <div class="cyber-form__group">
-          <label for="message" class="cyber-form__label">> ПЕРЕДАЧА ДАННЫХ (ПОЖЕЛАНИЯ К ЗАКАЗУ):</label>
-          <textarea id="message" name="message" rows="4" required placeholder="Опишите вашу задачу..." class="cyber-form__input"></textarea>
+          <label for="message" class="cyber-form__label">&gt; DATA TRANSMISSION (PROJECT DETAILS):</label>
+          <textarea id="message" name="message" rows="4" required minlength="5" maxlength="2000" placeholder="Describe your project..." class="cyber-form__input"></textarea>
         </div>
-        <button type="submit" class="btn-neon" style="width: 100%;">TRANSMIT DATA ></button>
+
+        <button type="submit" class="btn-neon">TRANSMIT DATA &gt;</button>
+
+        <p class="cyber-form__status" id="formStatus" role="status" aria-live="polite"></p>
       </form>
     </div>
   </div>
-
-  <script src="matrix.js"></script>
-  <script src="script.js"></script>
-
 </body>
 </html>

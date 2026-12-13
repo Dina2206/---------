@@ -3,15 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <meta name="description" content="Academic Art — работы Дины Курбановой">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Academic Art — Dina Kurbanova">
+  <meta property="og:description" content="Academic drawings, paintings and traditional artwork by Dina Kurbanova.">
+
   <title>Academic Art — Dina Kurbanova</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/normalize.css@8.0.1/normalize.css">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
   <div class="cursor" id="customCursor"></div>
@@ -40,9 +47,13 @@
     </div>
 
     <div class="gallery-page__slider">
-      <a href="freelance.html" class="gallery-page__arrow gallery-page__arrow--prev" aria-label="Предыдущая категория — Freelance">←</a>
+      <a href="freelance.html" class="gallery-page__arrow gallery-page__arrow--prev"
+         aria-label="Предыдущая категория — Freelance">←</a>
+
       <div class="gallery-page__grid" id="galleryGrid"></div>
-      <a href="digital.html" class="gallery-page__arrow gallery-page__arrow--next" aria-label="Следующая категория — Digital">→</a>
+
+      <a href="digital.html" class="gallery-page__arrow gallery-page__arrow--next"
+         aria-label="Следующая категория — Digital">→</a>
     </div>
   </main>
 
@@ -52,21 +63,20 @@
 
   <script>
     window.projects = [
-      { img: 'images/Diploma1.jpg', title: 'Charcoal drawing' },
-      { img: 'images/Diploma2.jpg', title: 'Gouache painting' },
-      { img: 'images/PrintCar.jpg', title: 'Typewriter — charcoal on paper' },
-      { img: 'images/Diplom.jpg', title: 'Gouache composition — diploma project' },
-      { img: 'images/Flowers.jpg', title: '"Vase with Flowers" - gouache on pape' },
-      { img: 'images/Pencil.jpg', title: '"Twigs" — pencil on paper' },
-      { img: 'images/Geom.jpg', title: 'Academic drawing in pencil' },
-      { img: 'images/Akvarel.jpg', title: '"Pink Still Life" — watercolor on paper' }
+      { img: 'images/works/Diploma1.jpg', title: 'Charcoal drawing' },
+      { img: 'images/works/Diploma2.jpg', title: 'Gouache painting' },
+      { img: 'images/works/PrintCar.jpg', title: 'Typewriter — charcoal on paper' },
+      { img: 'images/works/Diplom.jpg', title: 'Gouache composition — diploma project' },
+      { img: 'images/works/Flowers.jpg', title: '"Vase with Flowers" - gouache on pape' },
+      { img: 'images/works/Pencil.jpg', title: '"Twigs" — pencil on paper' },
+      { img: 'images/works/Geom.jpg', title: 'Academic drawing in pencil' },
+      { img: 'images/works/Akvarel.jpg', title: '"Pink Still Life" — watercolor on paper' }
     ];
-    
   </script>
 
-  <script src="matrix.js"></script>
-  <script src="gallery.js"></script>
-  <script src="script.js"></script>
+  <script src="js/matrix.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/script.js"></script>
 
 </body>
 </html>
